@@ -1,27 +1,14 @@
 # ML Journey
 
-A hands-on learning repository for Artificial Intelligence and Machine Learning, focused on building fundamentals, practicing with real datasets, and documenting progress through reproducible projects.
+A practical AI/ML learning repository documenting what I have studied, implemented and verified through code, notebooks and experiments.
 
-## Learning roadmap
+## Learning progress
 
-| Phase | Topics |
+| Milestone | Status |
 | --- | --- |
-| 1 | Python, Git, Jupyter, SQL |
-| 2 | NumPy, pandas, exploratory data analysis and visualization |
-| 3 | Linear algebra, probability, statistics and calculus |
-| 4 | Regression, classification, model evaluation and scikit-learn |
-| 5 | Deep learning and neural networks |
-| 6 | Model APIs, testing, deployment and MLOps |
-| 7 | Generative AI, LLMs and retrieval-augmented generation |
+| Day 1 — Python 3.12.10, VS Code, Jupyter, Git and GitHub setup | Completed |
 
-The roadmap describes learning goals, not completed work.
-
-## Progress
-
-- [x] Day 1 — Python 3.12.10, VS Code, Jupyter, Git and GitHub
-- [ ] Python practice and data manipulation
-- [ ] First end-to-end machine learning project
-- [ ] Model deployment and project documentation
+New entries will be added as the corresponding work is completed.
 
 ## Getting started (Windows PowerShell)
 
@@ -33,8 +20,8 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m jupyter notebook
 ```
 
-## Project documentation
+## Project evidence
 
-Each completed project should describe its problem, dataset source, preprocessing, baseline, evaluation metrics, results and reproduction steps.
+As projects are completed, their documentation will include code, dataset sources, setup instructions, evaluation results and limitations where applicable.
 
-**Status:** Active learning repository.
+**Status:** Active learning.
